@@ -1,0 +1,9 @@
+{
+  "name": "test",
+  "data": {
+    "year": "test",
+    "price": "InvalidPrice",
+    "CPU model": "test",
+    "Hard disk size": "1 TB"
+  }
+}

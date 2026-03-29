@@ -1,0 +1,6 @@
+spring:
+  profiles:
+    default: dev
+#api:
+#  base-uri: https://api.restful-api.dev/
+#  auth-base-uri: https://api.restful-api.dev/collections/products/
